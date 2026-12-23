@@ -55,11 +55,11 @@
 [Stock Tech Blog（Zenn）](https://zenn.dev/p/stock_inc) にて、現場で踏み抜いた落とし穴と、その越え方を書き付けております。
 
 <!-- BLOG-POST-LIST:START -->
+- [タイムアウトしたはずの検索が、まだディスクを読んでいた — フィルタ付きk-NNの総当たり転落と、1分平均が隠すIOPS飽和](https://zenn.dev/stock_inc/articles/filtered-knn-exact-fallback-iops)
 - [自分の会議録音から「偉人の名言」を作らせたら、意外と面白かった](https://zenn.dev/stock_inc/articles/ai-meigen-from-own-meetings)
 - [「検証環境は1つで足りる」を撤回した — 課題ごとに作って消すプレビュー環境](https://zenn.dev/stock_inc/articles/per-issue-preview-environments)
 - [AIに開発を任せる前に、AIに会社を教える — 組織ナレッジと、工程を横断させるレビュー](https://zenn.dev/stock_inc/articles/teach-ai-your-organization)
 - [ビルドが落ちたものだけが見える — ベースイメージの更新放置は「静かな方」が危ない](https://zenn.dev/stock_inc/articles/base-image-silent-staleness)
-- [AIは自我を持った — セキュリティインシデント急増を眺めながらの与太話](https://zenn.dev/stock_inc/articles/ai-self-awareness-fantasy)
 <!-- BLOG-POST-LIST:END -->
 
 ### 七、文の宛先
